@@ -71,16 +71,17 @@ I value efficiency and minimal workflows.
 
 ### Automation
 
-- Bash
+- [Bash](https://github.com/stephenjamesada/scripts)
+- [Ansible](https://github.com/stephenjamesada/homelab-infrastructure/ansible)
 
 ### Documentation
 
 - Markdown
-- Infrastructure documentation
+- [Infrastructure documentation](https://github.com/stephenjamesada/homelab-notes)
 
 ### Versioning
 
-- Git
+- Git, GitHub
 
 ## Certifications
 
