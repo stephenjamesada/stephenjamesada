@@ -72,7 +72,7 @@ I value efficiency and minimal workflows.
 ### Automation
 
 - [Bash](https://github.com/stephenjamesada/scripts)
-- [Ansible](https://github.com/stephenjamesada/homelab-infrastructure/ansible)
+- [Ansible](https://github.com/stephenjamesada/homelab-infrastructure/tree/main/ansible/playbooks)
 
 ### Documentation
 
