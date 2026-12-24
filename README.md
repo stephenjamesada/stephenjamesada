@@ -1,6 +1,6 @@
 # Hi, I'm Stephen
 
-IT Support Specialist | Linux Systems Enthusiast
+IT Support Specialist | Linux & Infrastructure Administration | Automation | Homelab Engineering
 
 **Located in**: St. Louis, Missouri
 
